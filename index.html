@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scholar · Academic English & Chess Mind</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231e2a4a'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23e0b85a' font-family='Georgia'>S</text></svg>">
+</head>
+<body>
+<!-- Login screen -->
+<section id="auth" class="auth hidden">
+  <div class="auth-art" aria-hidden="true">
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+    <div class="auth-quote">
+      <p class="serif">“The limits of my language mean the limits of my world.”</p>
+      <span>— Ludwig Wittgenstein</span>
+    </div>
+  </div>
+  <div class="auth-box">
+    <div class="logo"><span class="logo-mark">S</span><span class="serif">Scholar</span></div>
+    <h1 class="serif">Добро пожаловать</h1>
+    <p class="muted">Academic English · Writing · Grammar · Vocabulary · Listening · Chess Mind</p>
+    <div class="seg" id="authSeg"><button class="on" data-m="in">Вход</button><button data-m="up">Регистрация</button></div>
+    <form id="authForm" autocomplete="on">
+      <label>Логин или email<input id="aLogin" name="username" autocomplete="username" required minlength="3"></label>
+      <label>Пароль<input id="aPass" name="password" type="password" autocomplete="current-password" required minlength="6"></label>
+      <button class="btn big" id="aBtn" type="submit">Войти</button>
+      <p class="err" id="aErr"></p>
+    </form>
+    <p class="small muted" id="aMode"></p>
+  </div>
+</section>
+
+<!-- App -->
+<div id="app" class="hidden">
+  <aside class="side">
+    <div class="logo"><span class="logo-mark">S</span><span class="serif">Scholar</span></div>
+    <nav id="nav">
+      <a data-r="home"><i>◈</i>Главная</a>
+      <a data-r="vocab"><i>Aa</i>Vocabulary</a>
+      <a data-r="grammar"><i>§</i>Grammar</a>
+      <a data-r="writing"><i>✎</i>Writing</a>
+      <a data-r="listening"><i>♪</i>Listening</a>
+      <a data-r="chess"><i>♞</i>Chess Mind</a>
+    </nav>
+    <div class="side-foot">
+      <div class="sync" id="syncBadge">●</div>
+      <div class="who" id="who"></div>
+      <div class="row"><button class="chip" id="themeBtn" title="Тема">◐</button><button class="chip" id="logoutBtn">Выйти</button></div>
+    </div>
+  </aside>
+  <main id="view"></main>
+</div>
+<div id="toast"></div>
+
+<script src="js/config.js?v=3"></script>
+<script src="js/core.js?v=3"></script>
+<script src="data/vocab.js?v=3"></script>
+<script src="data/grammar.js?v=3"></script>
+<script src="data/writing.js?v=3"></script>
+<script src="data/listening.js?v=3"></script>
+<script src="js/vocab.js?v=3"></script>
+<script src="js/grammar.js?v=3"></script>
+<script src="js/writing.js?v=3"></script>
+<script src="js/listening.js?v=3"></script>
+<script src="js/chess.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
+</body>
+</html>
